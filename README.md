@@ -1,5 +1,7 @@
-<h3 align="center">vakavavaka</h3>
+<h1 align="center">Hi 👋, I'm vakavavaka</h1>
+- 📫 How to reach me **fayyzon54@gmail.com**
 
+<h3 align="left">Connect with me:</h3>
 <p align="left">
 </p>
 
